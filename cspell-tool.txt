@@ -11,3 +11,4 @@ pylance
 jellydn
 kofi
 buymeacoffee
+httpx2
