@@ -1,5 +1,5 @@
 def hello() -> str:
-    return "Hello from modern-python-2024-demo!"
+    return "Hello from modern-python-2026-demo!"
 
 
 def main() -> None:

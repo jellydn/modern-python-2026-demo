@@ -1,6 +1,6 @@
 from fastapi.testclient import TestClient
 
-from modern_python_2024_demo.main import app
+from modern_python_2026_demo.main import app
 
 client = TestClient(app)
 

@@ -1,4 +1,4 @@
-<h1 align="center">Welcome to modern-python-2024-demo 👋</h1>
+<h1 align="center">Welcome to modern-python-2026-demo 👋</h1>
 <p>
   This project is a demo for modern Python 2026 with FastAPI. It showcases the
   2026 toolchain: <a href="https://docs.astral.sh/uv/">uv</a> (the successor to
@@ -35,7 +35,7 @@ project plus the `dev` dependency group — all resolved from the committed
 ## Usage
 
 ```sh
-  uv run uvicorn modern_python_2024_demo.main:app --reload
+  uv run uvicorn modern_python_2026_demo.main:app --reload
 ```
 
 [![Run dev command](https://i.gyazo.com/aece13aeaf4ab3b984ea04d3c3137113.gif)](https://gyazo.com/aece13aeaf4ab3b984ea04d3c3137113)

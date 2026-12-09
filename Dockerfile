@@ -29,4 +29,4 @@ ENV PATH="/app/.venv/bin:$PATH"
 COPY --from=builder /app/.venv /app/.venv
 
 EXPOSE 8000
-CMD ["uvicorn", "modern_python_2024_demo.main:app", "--host", "0.0.0.0", "--port", "8000"]
+CMD ["uvicorn", "modern_python_2026_demo.main:app", "--host", "0.0.0.0", "--port", "8000"]
