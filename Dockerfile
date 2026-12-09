@@ -21,7 +21,7 @@ RUN uv sync --frozen --no-install-project
 COPY src ./src
 RUN uv sync --frozen --no-editable
 
-FROM python:3.14-slim
+FROM python:3.15-slim
 
 WORKDIR /app
 ENV PATH="/app/.venv/bin:$PATH"
