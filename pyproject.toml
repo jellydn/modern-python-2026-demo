@@ -29,7 +29,7 @@ dev = [
 
 [tool.ruff]
 # Rust-based linter + formatter (2026 default).
-target-version = "py314"
+target-version = "py315"
 line-length = 88
 
 [tool.ruff.lint]
@@ -37,7 +37,7 @@ extend-select = ["E501", "I", "B", "UP"]
 
 [tool.ty.environment]
 # ty reads project.requires-python by default; pin the exact target here.
-python-version = "3.14"
+python-version = "3.15"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

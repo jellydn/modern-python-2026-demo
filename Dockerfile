@@ -3,7 +3,7 @@
 # uv multi-stage build. The builder installs exactly what uv.lock says with
 # `uv sync --frozen`; the runtime image carries only the Python runtime and
 # the resolved virtualenv, so no pip/uv or build cache leaks into production.
-FROM ghcr.io/astral-sh/uv:python3.14-trixie-slim AS builder
+FROM ghcr.io/astral-sh/uv:python3.15-trixie-slim AS builder
 
 WORKDIR /app
 
@@ -21,7 +21,7 @@ RUN uv sync --frozen --no-install-project
 COPY src ./src
 RUN uv sync --frozen --no-editable
 
-FROM python:3.14-slim
+FROM python:3.15-slim
 
 WORKDIR /app
 ENV PATH="/app/.venv/bin:$PATH"

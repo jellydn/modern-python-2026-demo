@@ -28,7 +28,7 @@
   uv sync
 ```
 
-Creates the virtualenv (Python 3.14, per `.python-version`) and installs the
+Creates the virtualenv (Python 3.15, per `.python-version`) and installs the
 project plus the `dev` dependency group — all resolved from the committed
 `uv.lock`.
 
