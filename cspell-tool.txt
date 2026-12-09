@@ -12,3 +12,4 @@ jellydn
 kofi
 buymeacoffee
 httpx2
+pipx
