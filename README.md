@@ -22,6 +22,11 @@
 > Rye was retired in 2026; see the official
 > [Migrating to uv](https://rye.astral.sh/guide/uv/) guide.
 
+Use a recent uv. Older releases, such as uv 0.12.x, can download only release
+candidates of Python 3.15, so `uv sync` fails. Update uv first: run
+`uv self update` if you used the standalone installer, or upgrade it with your
+package manager (for example `brew upgrade uv` or `pipx upgrade uv`).
+
 ## Install
 
 ```sh
